@@ -1,0 +1,26 @@
+{
+  "jio": {
+    "protocol": "SSH",
+    "host": "1.2.3.4",
+    "port": "443",
+    "username": "user",
+    "password": "pass",
+    "sni": "bug.jio.com"
+  },
+  "airtel": {
+    "protocol": "SSH",
+    "host": "1.2.3.4",
+    "port": "443",
+    "username": "user",
+    "password": "pass",
+    "sni": "bug.jio.com"
+  },
+  "vi": {
+    "protocol": "SSH",
+    "host": "1.2.3.4",
+    "port": "443",
+    "username": "user",
+    "password": "pass",
+    "sni": "bug.jio.com"
+  }
+}
